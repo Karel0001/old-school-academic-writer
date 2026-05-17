@@ -1,0 +1,22 @@
+# Local settings
+**/.claude/settings.local.json
+
+# Large binaries
+*.epub
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.tif
+*.pptx
+
+# Python (old AcaWri agent)
+__pycache__/
+.venv/
+.env
+uv.lock
+
+# OS
+.DS_Store
+Thumbs.db
