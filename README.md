@@ -7,8 +7,7 @@ AI-assisted academic manuscript polishing toolkit for Claude Code.
 ```
 Academic writer/
 ├── .claude/skills/academic-polish/   # The skill
-├── VWM/                              # Example project: Visual Working Memory study
-├── EJPC/                             # Example project: Physical Activity meta-analysis
+└── Example/                          # Template project (copy this to start a new paper)
 └── .gitignore
 ```
 

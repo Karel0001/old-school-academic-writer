@@ -1,6 +1,10 @@
 # Local settings
 **/.claude/settings.local.json
 
+# User projects (private manuscripts)
+/EJPC/
+/VWM/
+
 # Large binaries
 *.epub
 *.pdf
