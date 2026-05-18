@@ -203,6 +203,24 @@ Produce the polished version:
 - Do NOT modify citation markers like [1], [2,3], (Smith et al., 2020)
 - Mark information gaps or unclear passages in the Critical Review
 
+#### Step 4.5 — Precautions
+
+Apply these constraints during rewrite:
+
+**Paraphrase borrowed language**
+If a reference article's sentence structure or phrasing is clearly echoed,
+paraphrase it.
+
+**Ban em dashes**
+Do not use em dashes (—). Use commas, colons, semicolons, or parentheses
+instead.
+
+**Vocabulary discipline**
+Before using a rare or highly specialized word (especially Latinate terms
+unfamiliar to general academic readers), verify it appears in at least one
+reference article. If no reference material uses it, choose a simpler
+alternative.
+
 ---
 
 ## Output Template
